@@ -11,7 +11,7 @@ Usage:
   python3 sarah_ai.py --research "https://example.com" # Analyze a single website
   python3 sarah_ai.py --demo                           # Demo mode with mock data
 
-Author: MSStrategies (MSStrategies)
+Author: MSStrategies
 """
 
 import os, sys, json, time, csv, re, argparse
@@ -541,7 +541,7 @@ Examples:
 ╔══════════════════════════════════════════════════════════╗
 ║  🤖 SARAH AI — Your AI Operations Assistant             ║
 ║  Lead Scraping • Website Analysis • Outreach Generation ║
-║  MSStrategies (MSStrategies)                       ║
+║  MSStrategies                                            ║
 ╚══════════════════════════════════════════════════════════╝
     """)
     
